@@ -1,8 +1,8 @@
 class Cast < Formula
   desc "Multi-agent framework for Claude Code"
   homepage "https://github.com/ek33450505/claude-agent-team"
-  url "https://github.com/ek33450505/claude-agent-team/archive/refs/tags/v10.9.2.tar.gz"
-  sha256 "dad3e7ae78c07923d80756691d52d15ef93fb9419e585bd5b75218b93be4cc7d"
+  url "https://github.com/ek33450505/claude-agent-team/archive/refs/tags/v10.10.0.tar.gz"
+  sha256 "016dded12b0113404764c3acdce8507d707015aba22f1c391749e77d90e82e00"
   license "MIT"
 
   depends_on "python"
@@ -35,6 +35,6 @@ class Cast < Formula
   end
 
   test do
-    assert_match "10.9.2", shell_output("#{bin}/cast --version")
+    assert_match "10.10.0", shell_output("#{bin}/cast --version")
   end
 end
